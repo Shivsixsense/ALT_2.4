@@ -1,0 +1,12 @@
+../Components/OTA/src/app_ota.c:78:6:init_device_ota	8	static
+../Components/OTA/src/app_ota.c:86:6:run_device_ota	8	static
+../Components/OTA/src/app_ota.c:114:5:Ota_check_for_new_software_on_server	8	static
+../Components/OTA/src/app_ota.c:129:5:Ota_download_new_software	64	static
+../Components/OTA/src/app_ota.c:174:12:validate_srec_file_checksum	368	static
+../Components/OTA/src/app_ota.c:211:5:extract_int_from_json	32	static
+../Components/OTA/src/app_ota.c:226:5:extract_str_from_json	240	static
+../Components/OTA/src/app_ota.c:244:12:parse_ota_server_response	24	static
+../Components/OTA/src/app_ota.c:315:5:GetFwSize	8	static
+../Components/OTA/src/app_ota.c:327:5:FileSrecVerifyChecksum	32	static
+../Components/OTA/src/app_ota.c:373:15:FileLibHexStringToByte	24	static
+../Components/OTA/src/app_ota.c:403:7:GetDeviceFwVersion	8	static
