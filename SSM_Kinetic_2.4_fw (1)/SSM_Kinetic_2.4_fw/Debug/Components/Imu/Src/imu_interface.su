@@ -1,0 +1,5 @@
+../Components/Imu/Src/imu_interface.c:66:5:init_imu	16	static
+../Components/Imu/Src/imu_interface.c:81:7:get_battery_voltage	8	static
+../Components/Imu/Src/imu_interface.c:93:13:imu_runtime_task	16	static
+../Components/Imu/Src/imu_interface.c:111:6:batt_measurement	8	static
+../Components/Imu/Src/imu_interface.c:132:7:GetBattVolt	8	static

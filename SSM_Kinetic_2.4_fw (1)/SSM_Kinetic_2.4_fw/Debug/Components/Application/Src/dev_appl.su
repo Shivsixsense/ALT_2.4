@@ -1,0 +1,8 @@
+../Components/Application/Src/dev_appl.c:83:5:start_can_component	16	static
+../Components/Application/Src/dev_appl.c:99:6:StartDefaultTask	16	static
+../Components/Application/Src/dev_appl.c:173:13:device_can_task	16	static
+../Components/Application/Src/dev_appl.c:189:13:GpsHandler	8	static
+../Components/Application/Src/dev_appl.c:208:13:device_error_handler	8	static
+../Components/Application/Src/dev_appl.c:219:7:create_can_data_JSON_string	16	static
+../Components/Application/Src/dev_appl.c:297:7:create_electric_vehicle_JSON_string	80	static
+../Components/Application/Src/dev_appl.c:342:5:GetImbStatus	8	static
