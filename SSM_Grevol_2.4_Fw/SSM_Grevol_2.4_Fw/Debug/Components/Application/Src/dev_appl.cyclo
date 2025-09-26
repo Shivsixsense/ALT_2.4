@@ -1,0 +1,9 @@
+../Components/Application/Src/dev_appl.c:92:5:start_can_component	2
+../Components/Application/Src/dev_appl.c:108:6:StartDefaultTask	16
+../Components/Application/Src/dev_appl.c:233:13:device_can_task	1
+../Components/Application/Src/dev_appl.c:249:13:GpsHandler	3
+../Components/Application/Src/dev_appl.c:268:13:device_error_handler	1
+../Components/Application/Src/dev_appl.c:279:7:create_can_data_JSON_string	4
+../Components/Application/Src/dev_appl.c:348:5:GetImbStatus	1
+../Components/Application/Src/dev_appl.c:353:5:GetCtrlImbstatus	1
+../Components/Application/Src/dev_appl.c:358:5:GetImbFlashStatus	1
